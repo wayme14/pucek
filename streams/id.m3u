@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-01 01:10:22
+# Generated: 2026-12-02 01:20:02
 
 #EXTINF:-1 tvg-id="RCTI (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/580/580-LOGO-m.png",RCTI (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796098221-36d27d4e2f91ce5308f27b8df9e78f4b-0-1c44dfade32574c371eed28c15bc3564
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796185201-f1196bae7a68edaed15daac826e54ded-0-6740121fd15c332d8ea092bbe646a136
 
 #EXTINF:-1 tvg-id="MNCTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/581/581-LOGO-m.png",MNCTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1796098221-3aa684ebd4ad62fcbdd75aed0f884673-0-e5313f3a72bf02bc4c668c4d0032dd35
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796210401~hmac=461c9babe83f33aa420a802065c7a0c6d65a83dd67648dca9b156cc30e6f92de
 
 #EXTINF:-1 tvg-id="GTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/582/582-LOGO-m.png",GTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796098221-37a9e55b765ad7e1635da476dafc15c7-0-f53b072a1c73c538361e75421b8aed5b
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796185201-601ee5326d3fdc4d3dba158de610c209-0-76be882f70a883a17044e41bd3e8ed1a
 
 #EXTINF:-1 tvg-id="iNews (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/583/583-LOGO-m.png",iNews (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-inews.rctiplus.id/inews2023.m3u8?auth_key=1796098222-71c3611c21892f0c4f5dc0648abc1023-0-80bea64d53a4088e7d0eb9368ce19e46
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796185202-0840c722951b89da385e44edd9c15875-0-cab89cf63d3d9355c8a871c47663d2f2
