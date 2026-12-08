@@ -1,22 +1,12 @@
 #EXTM3U
-# Generated: 2026-12-08 01:20:55
+# Generated: 2026-12-08 17:43:03
 
 #EXTINF:-1 tvg-id="RCTI (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/580/580-LOGO-m.png",RCTI (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796703654-171cac8cc09debe3c20337f8a168bfda-0-db20facc5d8ebbc6cd0698d7d91253c3
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796762582-f9f9fda0ad0776576239639a476dd61b-0-ff8e9a73ccae7ae5f7ebf5ebf06bc120
 
 #EXTINF:-1 tvg-id="MNCTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/581/581-LOGO-m.png",MNCTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796728854~hmac=036ec8d24a91abede350c3029421a2f7fc831ede72b252c17176daaf369f78f7
-
-#EXTINF:-1 tvg-id="GTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/582/582-LOGO-m.png",GTV (R+)
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796703655-140a54986489a06d6c75074fbabaa927-0-d1967fa110526774c685e84df9a0e138
-
-#EXTINF:-1 tvg-id="iNews (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/583/583-LOGO-m.png",iNews (R+)
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796703655-9887e12c0b64671175da5c24ee9ee60c-0-0191ee51eac96d29025a78be6dc9f3bd
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796787783~hmac=dda2deec88d65cf2d3a2cc1776866d79e10ab857f4003f2ece9e71cd82047239
