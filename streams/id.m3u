@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated: 2026-12-16 13:26:15
+# Generated: 2026-12-16 14:09:28
 
 #EXTINF:-1 tvg-id="MNCTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/581/581-LOGO-m.png",MNCTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797463574~hmac=06668d0a65767026b3c05e18e331444d51d7dd7fc85e22b1904b4c061dfd36f4
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797466168~hmac=d0201f444ffb0159b50e8f09e27f909e9c8bc5b7629c06b5a2a3d659097dc65e
