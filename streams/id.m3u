@@ -1,7 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-17 12:26:49
+# Generated: 2026-12-17 21:48:48
+
+#EXTINF:-1 tvg-id="RCTI (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/580/580-LOGO-m.png",RCTI (R+)
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797580127~hmac=86617aa72ec3f97608d6aee710c3686dd61db03cba6159b12e13f9c15316e0d1
 
 #EXTINF:-1 tvg-id="MNCTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/581/581-LOGO-m.png",MNCTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797546408~hmac=f706ff868e864ffa4d33db9ceaa0d617790f27c539667e97c76c0fb36c248b2c
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797580127~hmac=9bc801d8b7c02d8c863a896f860f2b7de13b4114b15ecba017b5de0eb6898076
+
+#EXTINF:-1 tvg-id="GTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/582/582-LOGO-m.png",GTV (R+)
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797580127~hmac=a5fb34d9ccc2f0a4a531193ff3af25dad223def479364e16483f5a8fd81d1104
+
+#EXTINF:-1 tvg-id="iNews (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/583/583-LOGO-m.png",iNews (R+)
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797580128~hmac=e119634954d7f30af9624bdf7398242a936ac64688be476372e62a3362f0f1d3
