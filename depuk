@@ -714,26 +714,26 @@ https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/runtime.png" group-title="MOVIES",LA | Runtime Terror
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-18 12:01:38
+# Updated: 2026-12-18 21:37:58
 
 #EXTINF:-1 tvg-id="RCTI (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/580/580-LOGO-m.png",RCTI (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797631296~hmac=105a243e69c5ab39037e925182a61381a9f6e2051f59b9a60202a556e18d3f99
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797665877~hmac=f52ed0536700e091e5e734f0a4628be15932a465d06130c01286e379e25169c6
 
 #EXTINF:-1 tvg-id="MNCTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/581/581-LOGO-m.png",MNCTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797631296~hmac=99e649a1037fededbaec0920e8d6ec710b283105113396fa6b5833908f375d82
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797665877~hmac=c04016dbb793b0f651c5f08e9c70b500fd5a29b9c567207dcbf9dc926ebb9260
 
 #EXTINF:-1 tvg-id="GTV (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/582/582-LOGO-m.png",GTV (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797631297~hmac=690c45b625f69df5a5fa46b6e5c38b92fe0b4e0858816eb910770e01b0a0ef3c
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797665878~hmac=5f5cfb51884ff745f46112b8301e396920996166fad2e80f0c9aeab7364a3280
 
 #EXTINF:-1 tvg-id="iNews (R+)" group-title="INDONESIA" tvg-logo="https://www.visionplus.id/images/repository/583/583-LOGO-m.png",iNews (R+)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797631298~hmac=90f5a3fcde45f904765deea9471cb7f81c432c3aad25071b1bf0c9186af504fc
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797665878~hmac=03af2dde0fa6d1d7d90abae1353a304ab88ad1995b239d51cee76e0e5cae1170
 
 # === END RCTI+ SECTION ===
